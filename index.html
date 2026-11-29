@@ -10,6 +10,8 @@
             font-family: Arial, sans-serif;
             margin: 0;
             color: #4a3525 !important;
+            /* ESTO QUITA LA CUADRÍCULA DE FONDO */
+            background-image: none !important; 
         }
         
         /* HEADER CON EL LOGO A LA IZQUIERDA */
@@ -18,9 +20,9 @@
             padding: 15px 30px;
             display: flex;
             align-items: center;
-            justify-content: flex-start; /* ESTO PEGA TODO A LA IZQUIERDA */
+            justify-content: flex-start;
             box-shadow: 0 2px 10px rgba(0,0,0,0.05);
-            gap: 30px; /* Separación entre el logo y el menú */
+            gap: 30px;
         }
 
 
@@ -31,9 +33,9 @@
         }
 
 
+        /* Le quitamos el borde redondeado a la imagen para que se vea natural */
         .logo-container img {
-            height: 45px;
-            border-radius: 5px;
+            height: 50px; 
         }
 
 
@@ -48,7 +50,7 @@
         .nav-links {
             display: flex;
             gap: 20px;
-            margin-right: auto; /* Empuja el botón del carrito a la derecha */
+            margin-right: auto; 
         }
 
 
@@ -152,9 +154,9 @@
 
 
     <header class="header">
-        <!-- AQUÍ ESTÁ LA FOTO CON EL NOMBRE CORREGIDO -->
+        <!-- AQUÍ ESTÁ LA FOTO CON EL NOMBRE .PNG -->
         <div class="logo-container">
-            <img src="./assets/img/1795929724241.jpg" alt="Logo">
+            <img src="./assets/img/1795929724241.png" alt="Logo Panela Store">
             <span class="logo-text">PANELA STORE</span>
         </div>
         
