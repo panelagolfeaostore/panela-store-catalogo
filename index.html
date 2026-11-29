@@ -1,4 +1,4 @@
-[11/29/2026 6:43 PM] Antonio Ramirez: <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
@@ -18,12 +18,14 @@
             --btn-hover: #6b4c37; /* Color del botón al pasar el mouse */
         }
 
+
         body {
             background-color: var(--bg-color);
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             color: var(--text-dark);
             margin: 0;
         }
+
 
         /* Estilos para los títulos con degradado */
         h1, h2 {
@@ -33,11 +35,13 @@
             font-weight: bold;
         }
 
+
         h3 {
             color: var(--text-dark);
             font-size: 1.2rem;
             margin: 10px 0;
         }
+
 
         /* --- ESTILOS DEL ENCABEZADO (MENÚ) --- */
         .main-header {
@@ -45,6 +49,7 @@
             box-shadow: 0 2px 10px rgba(0,0,0,0.05);
             padding: 15px 0;
         }
+
 
         .header-navigation {
             display: flex;
@@ -55,6 +60,7 @@
             padding: 0 20px;
         }
 
+
         /* El Logo ahora usa el café oscuro */
         .logo-text {
             font-size: 1.5rem;
@@ -62,6 +68,7 @@
             letter-spacing: 2px;
             color: var(--text-dark); 
         }
+
 
         .nav-list {
             list-style: none;
@@ -71,6 +78,7 @@
             padding: 0;
         }
 
+
         /* Los enlaces del menú también usan el café oscuro */
         .nav-link {
             text-decoration: none;
@@ -79,9 +87,11 @@
             transition: color 0.3s;
         }
 
+
         .nav-link:hover {
             color: var(--accent-color); /* Al pasar el mouse, se iluminan en tono tierra */
         }
+
 
         /* El botón del carrito usa el mismo café oscuro */
         .button-primary {
@@ -97,10 +107,12 @@
             gap: 8px;
         }
 
+
         .button-primary:hover {
             background-color: var(--btn-hover);
         }
         /* -------------------------------------- */
+
 
         .hero-section {
             background-color: #f0e6d6; 
@@ -108,6 +120,7 @@
             text-align: center;
             margin-bottom: 40px;
         }
+
 
         .products-grid {
             display: grid;
@@ -118,6 +131,7 @@
             padding: 0 20px;
         }
 
+
         .product-card {
             background-color: white;
             border-radius: 10px;
@@ -127,15 +141,19 @@
             transition: transform 0.3s;
         }
 
+
         .product-card:hover {
             transform: translateY(-5px);
         }
-[11/29/2026 6:43 PM] Antonio Ramirez: .product-card img {
+
+
+        .product-card img {
             max-width: 100%;
             height: auto;
             border-radius: 5px;
             margin-bottom: 15px;
         }
+
 
         .price {
             color: var(--accent-color);
@@ -143,6 +161,7 @@
             font-size: 1.2rem;
             margin-bottom: 15px;
         }
+
 
         .add-to-cart {
             background-color: var(--btn-bg);
@@ -155,6 +174,7 @@
             font-weight: bold;
             transition: background-color 0.3s;
         }
+
 
         .add-to-cart:hover {
             background-color: var(--btn-hover);
@@ -183,11 +203,13 @@
             </div>
         </header>
 
+
         <main>
             <section class="hero-section">
                 <h1>Bienvenidos a Panela Store</h1>
                 <p style="color: var(--text-light);">Descubre nuestra colección de pantalones y bodys con los mejores estilos.</p>
             </section>
+
 
             <section class="products-section">
                 <h2 id="pantalones" style="text-align: center; margin-bottom: 40px; font-size: 2rem;">Nuestros Pantalones</h2>
@@ -201,6 +223,7 @@
                         <button class="add-to-cart" data-name="Pantalón Skinny" data-price="25.00">Agregar al Carrito</button>
                     </div>
 
+
                     <!-- Producto de ejemplo 2 -->
                     <div class="product-card">
                         <img src="./assets/img/rectangle-20-2.png" alt="Body Negro">
@@ -209,14 +232,17 @@
                         <button class="add-to-cart" data-name="Body Manga Corta" data-price="18.00">Agregar al Carrito</button>
                     </div>
 
+
                 </div>
             </section>
         </main>
     </div>
 
+
     <!-- Script para el carrito y WhatsApp -->
     <script>
         let cart = [];
+
 
         document.querySelectorAll('.add-to-cart').forEach(button => {
             button.addEventListener('click', (e) => {
@@ -227,11 +253,12 @@
             });
         });
 
+
         document.getElementById('btn-carrito').addEventListener('click', (e) => {
             e.preventDefault();
             if (cart.length === 0) {
                 alert('Tu carrito está vacío.');
-[11/29/2026 6:43 PM] Antonio Ramirez: return;
+                return;
             }
             let message = 'Hola Panela Store, quiero pedir:%0A';
             let total = 0;
@@ -242,8 +269,8 @@
             message += %0ATotal: $${total.toFixed(2)};
             
             // Reemplaza '1234567890' con el número de WhatsApp de la tienda
-            const phone = '1234567890'; 
-            window.open(https://wa.me/${phone}?text=${message}, '_blank');
+            const phone = '+584248116065'; 
+            window.open(`https://wa.me/${phone}?text=${message}`, '_blank');
         });
     </script>
 </body>
